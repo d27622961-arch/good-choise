@@ -1,0 +1,6 @@
+{
+  "name": "HER CHOICE",
+  "description": "HER CHOICE — Feminine fashion, beauty, skincare, accessories, and lifestyle boutique with curated rose-pink elegance and direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
